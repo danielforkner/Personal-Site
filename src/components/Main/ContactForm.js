@@ -33,7 +33,7 @@ const ContactForm = () => {
   return (
     <article id="contact">
       <h2>Contact</h2>
-      <p>Contact me at daniel.forkner@gmail.com</p>
+      <p>Contact me at danielforkner.com@gmail.com</p>
       {/* <form onSubmit={handleSubmit}>
         <div>
           <label htmlFor="name">Name:</label>
